@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+dist/
+build/
+.next/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Segurança e Local
+.env
+.env.local
+.sentinel.pids
+error.log
+backend/error.log
+vision-service/error.log
+
+# OS
+.DS_Store
+Thumbs.db

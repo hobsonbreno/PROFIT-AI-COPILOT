@@ -1,0 +1,6 @@
+ultralytics
+opencv-python
+mss
+python-socketio[client]
+requests
+numpy

@@ -1,0 +1,6 @@
+{
+  "model": "google/gemini-2.0-flash-exp:free",
+  "endpoint": "https://openrouter.ai/api/v1",
+  "apiKey": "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",
+  "agent_id": "sentinel-trading-agent"
+}
