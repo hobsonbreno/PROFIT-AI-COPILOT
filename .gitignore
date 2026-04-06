@@ -1,0 +1,26 @@
+# Dependências e Builds
+node_modules/
+dist/
+build/
+.next/
+out/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints
+
+# Segurança e Local
+.env
+.env.local
+.env.*.local
+.sentinel.pids
+*.log
+backend/error.log
+vision-service/error.log
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
